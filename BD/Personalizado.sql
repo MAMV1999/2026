@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 26-11-2026 a las 17:57:13
+-- Tiempo de generación: 06-12-2026 a las 01:52:24
 -- Versión del servidor: 10.1.31-MariaDB
 -- Versión de PHP: 7.2.3
 
@@ -1406,7 +1406,7 @@ ALTER TABLE `mensualidad_detalle`
 -- AUTO_INCREMENT de la tabla `registro_encuesta_alumno`
 --
 ALTER TABLE `registro_encuesta_alumno`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=158;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=163;
 
 --
 -- AUTO_INCREMENT de la tabla `registro_encuesta_docentes`
@@ -1424,7 +1424,7 @@ ALTER TABLE `registro_encuesta_general`
 -- AUTO_INCREMENT de la tabla `registro_encuesta_registro`
 --
 ALTER TABLE `registro_encuesta_registro`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=235;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=325;
 
 --
 -- AUTO_INCREMENT de la tabla `registro_utiles`
